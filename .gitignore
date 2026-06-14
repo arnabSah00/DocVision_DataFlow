@@ -7,9 +7,9 @@ Models/
 *.pth
 *.pt
 
-# embeddings
-*.npy
-*.pkl
+# # embeddings
+# *.npy
+# *.pkl
 
 # cache
 cache/
