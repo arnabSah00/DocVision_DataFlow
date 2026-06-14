@@ -1,0 +1,25 @@
+# dataset
+Data/
+rvl-cdip.tar.gz
+
+# models
+Models/
+*.pth
+*.pt
+
+# embeddings
+*.npy
+*.pkl
+
+# cache
+cache/
+__pycache__/
+
+# notebook cache
+.ipynb_checkpoints/
+
+# vscode
+.vscode/
+
+# python
+*.pyc
